@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferretería Anselmo - Catálogo y Servicios</title>
+    
+    <link rel="icon" type="image/png" href="assets/img/logo.png">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferretería Anselmo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- 1. ENCABEZADO Y NAVEGACIÓN -->
+    <header>
+        <h1>Ferretería Anselmo</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#reseñas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. CONTENIDO PRINCIPAL -->
+    <main>
+        
+        <!-- Sección de Bienvenida -->
+        <section id="inicio">
+            <h2>Todo lo que necesitas para tus proyectos y reparaciones</h2>
+            <p>Herramientas manuales, eléctricas, materiales de construcción y bazar ferretero.</p>
+        </section>
+
+        <!-- Sección de Productos -->
+        <section id="productos">
+            <h2>Nuestros Productos destacados</h2>
+            <div class="productos-contenedor">
+    <!-- Producto 1 -->
+    <div class="card">
+        <img src="assets/img/taladro.jpg" alt="Taladro Percutor ">
+        <h3>Taladro Percutor</h3>
+        <p>Ideal forzar perforaciones en mampostería y madera.</p>
+        <span class="precio">$85.000</span>
+        <button>Ver Detalle</button>
+    </div>
+
+    <!-- Producto 2 -->
+    <div class="card">
+        <img src="assets/img/amoladora.jpg" alt="Amoladora Angular">
+        <h3>Amoladora Angular 4-1/2"</h3>
+        <p>Potencia de 800W, perfecta para cortes en metal y desbaste. Diseño ergonómico.</p>
+        <span class="precio">$62.500</span>
+        <button>Ver Detalle</button>
+    </div>
+
+    <!-- Producto 3 -->
+    <div class="card">
+        <img src="assets/img/llaves.jpg" alt="Juego de Llaves Combinadas">
+        <h3>Juego de Llaves Combinadas</h3>
+        <p>Set de 12 piezas de acero cromo vanadio. Medidas milimétricas de alta resistencia.</p>
+        <span class="precio">$34.000</span>
+        <button>Ver Detalle</button>
+    </div>
+
+    <!-- Producto 4 -->
+    <div class="card">
+        <img src="assets/img/cinta.jpg" alt="Cinta Métrica Profesional">
+        <h3>Cinta Métrica 5 Metros</h3>
+        <p>Cinta reforzada con freno automático y carcasa de alto impacto anti-caídas.</p>
+        <span class="precio">$9.800</span>
+        <button>Ver Detalle</button>
+    </div>
+</div>
+        </section>
+
+        <!-- Sección de Reseñas -->
+        <section id="reseñas">
+            <h2>Lo que dicen nuestros clientes</h2>
+            
+            <div class="reseñas-contenedor">
+                <article class="tarjeta-reseña">
+                    <p class="comentario">"Excelente atención y asesoramiento. Conseguí justo el tornillo que necesitaba para arreglar mi chipote chillón."</p>
+                    <p class="autor">— Roberto Bolaños</p>
+                </article>
+
+                <article class="tarjeta-reseña">
+                    <p class="comentario">"Muy buena calidad en las herramientas de mano y precios acordes."</p>
+                    <p class="autor">— Mariana Rodríguez</p>
+                </article>
+
+                <article class="tarjeta-reseña">
+                    <p class="comentario">"El catálogo online es súper claro y la atención por WhatsApp fue rápida."</p>
+                    <p class="autor">— Alberto Fernandez</p>
+                </article>
+            </div>
+        </section>
+        
+        <!-- Sección de Contacto -->
+        <section id="contacto">
+            <h2>Contacto y Presupuestos</h2>
+            <div class="info-contacto-extra" style="text-align: center; margin-bottom: 2rem;">
+                <p>📞 <strong>Teléfono / WhatsApp:</strong> <a href="https://wa.me/5491112345678" target="_blank" style="color: #03d73b; text-decoration: none;">+54 9 11 1234-5678</a></p>
+                <p>📷 <strong>Instagram:</strong> <a href="https://instagram.com/ferreteriaAnselmo" target="_blank" style="color: #f59e0b; text-decoration: none;">@Ferreteria.Anselmo</a></p>
+            </div>
+
+            <form action="https://formspree.io/f/tu-codigo-aqui" method="POST" class="formulario-contacto">
+                <div class="campo-form">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                </div>
+
+                <div class="campo-form">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                </div>
+
+                <div class="campo-form">
+                    <label for="mensaje">Mensaje o Consulta:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required placeholder="¿Qué herramientas o presupuesto estás buscando? :) "></textarea>
+                </div>
+
+                <button type="submit">Enviar Consulta</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- 3. PIE DE PÁGINA -->
+    <footer>
+        <p>&copy; 2026 Ferretería Anselmo - Todos los derechos reservados.</p>
+        <p><a href="#inicio" class="btn-subir">⬆ Volver arriba</a></p>
+    </footer>
+
+</body>
+</html>
