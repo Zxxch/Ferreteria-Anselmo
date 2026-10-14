@@ -1,6 +1,6 @@
 # Proyecto Ferretería Anselmo - Pre-Entrega HTML/CSS
 
-Este proyecto es una página web responsive para la ferretería ficticia "Anselmo", desarrollada para el curso de Front End de Talento Tech.
+Este proyecto es una página web responsive para la ferretería ficticia "Anselmo", que desarrollé para el curso de Front End de Talento Tech :)
 
 ## Características
 - **Estructura semántica:** Utiliza etiquetas HTML5 (`header`, `nav`, `main`, `section`, `footer`).
