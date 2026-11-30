@@ -4,30 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ferretería Anselmo - Catálogo y Servicios</title>
-    
+    <meta name="description" content="Ferretería Anselmo: catálogo online de herramientas manuales, eléctricas, materiales de construcción y presupuestos a medida.">
+    <meta name="keywords" content="ferretería, herramientas, taladro, amoladora, construcción, presupuestos, Ferretería Anselmo">
+    <meta name="author" content="Ferretería Anselmo">
     <link rel="icon" type="image/png" href="assets/img/logo.png">
 
     <link rel="stylesheet" href="css/styles.css">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ferretería Anselmo</title>
-    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
     <!-- 1. ENCABEZADO Y NAVEGACIÓN -->
-    <header>
-        <h1>Ferretería Anselmo</h1>
-        <nav>
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#productos">Productos</a></li>
-                <li><a href="#reseñas">Reseñas</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+   
+        <header>
+    <h1>Ferretería Anselmo</h1>
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#reseñas">Reseñas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    <button id="btn-abrir-carrito" class="btn-carrito-header" aria-label="Abrir carrito de compras">
+        🛒 Carrito (<span id="contador-carrito">0</span>)
+    </button>
+</header>
+
+
+    
 
     <!-- 2. CONTENIDO PRINCIPAL -->
     <main>
@@ -41,43 +46,8 @@
         <!-- Sección de Productos -->
         <section id="productos">
             <h2>Nuestros Productos destacados</h2>
-            <div class="productos-contenedor">
-    <!-- Producto 1 -->
-    <div class="card">
-        <img src="assets/img/taladro.jpg" alt="Taladro Percutor ">
-        <h3>Taladro Percutor</h3>
-        <p>Ideal forzar perforaciones en mampostería y madera.</p>
-        <span class="precio">$85.000</span>
-        <button>Ver Detalle</button>
-    </div>
-
-    <!-- Producto 2 -->
-    <div class="card">
-        <img src="assets/img/amoladora.jpg" alt="Amoladora Angular">
-        <h3>Amoladora Angular 4-1/2"</h3>
-        <p>Potencia de 800W, perfecta para cortes en metal y desbaste. Diseño ergonómico.</p>
-        <span class="precio">$62.500</span>
-        <button>Ver Detalle</button>
-    </div>
-
-    <!-- Producto 3 -->
-    <div class="card">
-        <img src="assets/img/llaves.jpg" alt="Juego de Llaves Combinadas">
-        <h3>Juego de Llaves Combinadas</h3>
-        <p>Set de 12 piezas de acero cromo vanadio. Medidas milimétricas de alta resistencia.</p>
-        <span class="precio">$34.000</span>
-        <button>Ver Detalle</button>
-    </div>
-
-    <!-- Producto 4 -->
-    <div class="card">
-        <img src="assets/img/cinta.jpg" alt="Cinta Métrica Profesional">
-        <h3>Cinta Métrica 5 Metros</h3>
-        <p>Cinta reforzada con freno automático y carcasa de alto impacto anti-caídas.</p>
-        <span class="precio">$9.800</span>
-        <button>Ver Detalle</button>
-    </div>
-</div>
+            <div id="productos-contenedor" class="productos-contenedor"></div>
+        
         </section>
 
         <!-- Sección de Reseñas -->
@@ -110,7 +80,7 @@
                 <p>📷 <strong>Instagram:</strong> <a href="https://instagram.com/ferreteriaAnselmo" target="_blank" style="color: #f59e0b; text-decoration: none;">@Ferreteria.Anselmo</a></p>
             </div>
 
-            <form action="https://formspree.io/f/tu-codigo-aqui" method="POST" class="formulario-contacto">
+            <form id="formulario-contacto" action="https://formspree.io/f/xyewaroy" method="POST" class="formulario-contacto" novalidate>
                 <div class="campo-form">
                     <label for="nombre">Nombre completo:</label>
                     <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
@@ -127,6 +97,7 @@
                 </div>
 
                 <button type="submit">Enviar Consulta</button>
+                <p id="mensaje-formulario" style="margin-top: 1rem; font-weight: 600; text-align: center;"></p>
             </form>
         </section>
 
@@ -137,6 +108,22 @@
         <p>&copy; 2026 Ferretería Anselmo - Todos los derechos reservados.</p>
         <p><a href="#inicio" class="btn-subir">⬆ Volver arriba</a></p>
     </footer>
+<!-- MODAL / PANEL DEL CARRITO -->
+    <aside id="panel-carrito" class="panel-carrito oculto" aria-label="Carrito de compras">
+        <div class="carrito-contenido">
+            <div class="carrito-header">
+                <h2>Tu Carrito</h2>
+                <button id="btn-cerrar-carrito" aria-label="Cerrar carrito">✖</button>
+            </div>
+            <div id="lista-carrito" class="lista-carrito"></div>
+            <div class="carrito-footer">
+                <p class="carrito-total">Total: $<span id="total-carrito">0</span></p>
+                <button id="btn-finalizar-compra" class="btn-comprar">Finalizar Compra</button>
+            </div>
+        </div>
+    </aside>
 
+    <script src="js/script.js"></script>
+</body>
 </body>
 </html>
